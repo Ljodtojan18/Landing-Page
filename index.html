@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LJ C. Odtojan | Software Engineer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">LJ<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="menu-btn" id="menuBtn">☰</div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="greeting">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+                <h1>
+                    Hi, I'm <span>LJ C. Odtojan</span>
+                </h1>
+
+                <h2>Software Engineer</h2>
+
+                <p class="description">
+                    I am an aspiring software engineer passionate about
+                    creating creative, functional, and user-friendly
+                    digital experiences. I enjoy learning new technologies
+                    and turning ideas into reality through code.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">
+                        My Projects
+                    </a>
+
+                    <a href="#about" class="btn secondary-btn">
+                        About Me
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- PROFILE IMAGE -->
+            <div class="profile-container">
+                <div class="profile-circle">
+                    <img
+                        src="1.jpg"
+                        alt="Profile Picture"
+                    >
+                </div>
+                <div class="circle-decoration"></div>
+            </div>
+
+            <!-- CAROUSEL ARROWS -->
+            <button class="arrow prev" id="prevBtn">&#10094;</button>
+            <button class="arrow next" id="nextBtn">&#10095;</button>
+
+            <!-- SLIDE INDICATORS -->
+            <div class="dots" id="dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="section" id="projects">
+            <p class="section-label">WHAT I CREATE</p>
+            <h2>My Projects</h2>
+            <p>Here are some of the projects I have worked on.</p>
+
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>Web Development</h3>
+                    <p>Creating simple and responsive websites using HTML and CSS.</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Python Projects</h3>
+                    <p>Developing programs and solving problems using Python.</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>JavaScript Projects</h3>
+                    <p>Building interactive and functional web experiences.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="section skills-section" id="skills">
+            <p class="section-label">MY EXPERTISE</p>
+            <h2>My Skills</h2>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>HTML</h3>
+                    <p>Web Structure</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>CSS</h3>
+                    <p>Web Styling</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>JavaScript</h3>
+                    <p>Web Interactivity</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Python</h3>
+                    <p>Programming</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="section contact-section" id="contact">
+            <p class="section-label">LET'S CONNECT</p>
+            <h2>Contact Me</h2>
+            <p>Have a project or idea? Let's work together!</p>
+            <a href="mailto:your-email@example.com" class="btn primary-btn">
+                Send Me an Email
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 LJ C. Odtojan | Software Engineer</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
